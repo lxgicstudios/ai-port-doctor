@@ -1,0 +1,32 @@
+{
+  "name": "ai-port-doctor",
+  "version": "1.0.0",
+  "description": "Diagnose and fix port conflicts instantly - find what's using a port and kill it",
+  "main": "index.js",
+  "bin": {
+    "ai-port-doctor": "./index.js"
+  },
+  "keywords": [
+    "port",
+    "kill",
+    "process",
+    "conflict",
+    "cli",
+    "developer-tools",
+    "devtools"
+  ],
+  "author": "LXGIC Studios",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lxgicstudios/ai-port-doctor"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "inquirer": "^8.2.6"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
