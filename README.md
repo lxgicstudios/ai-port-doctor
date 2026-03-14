@@ -102,6 +102,24 @@ $ npx ai-port-doctor 3000 -k
 | 8080 | Tomcat, alt HTTP |
 | 27017 | MongoDB |
 
+## FAQ
+
+### Does it work on Windows?
+
+Yes. ai-port-doctor uses `netstat` on Windows, `lsof` on macOS, and `ss` on Linux. All platforms supported.
+
+### Can it kill system processes?
+
+Only with `-f --force`. By default it prompts for confirmation. Some system processes require sudo/admin privileges.
+
+### What if the port is used by Docker?
+
+It shows Docker container info when detected. You can kill the container process, but consider `docker stop` instead for cleaner shutdown.
+
+### How do I find which port my app should use?
+
+Run `npx ai-port-doctor --suggest` to see available ports, or `--range 3000-4000` to find a free port in a specific range.
+
 ## License
 
 MIT
