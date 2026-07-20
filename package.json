@@ -13,7 +13,15 @@
     "conflict",
     "cli",
     "developer-tools",
-    "devtools"
+    "devtools",
+    "networking",
+    "diagnostics",
+    "ai",
+    "automation",
+    "server",
+    "typescript",
+    "debugging",
+    "local-dev"
   ],
   "author": "LXGIC Studios",
   "license": "MIT",

@@ -2,6 +2,15 @@
 
 Diagnose and fix port conflicts instantly. Find what's using a port and kill it.
 
+
+## Works With
+
+- 🤖 Claude / Claude Code
+- 🔵 Cursor
+- 💚 GPT / ChatGPT
+- ⚡ Copilot
+- 🧩 MCP servers
+
 ## Install
 
 ```bash
